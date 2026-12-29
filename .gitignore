@@ -1,0 +1,15 @@
+# Yüklenen öğrenci fotoğrafları (klasör koruması hariç)
+uploads/students/*
+!uploads/students/.htaccess
+
+# Paket, ortam ve log dosyaları
+*.zip
+*.log
+.env
+.env.*
+
+# İşletim sistemi ve editör dosyaları
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
